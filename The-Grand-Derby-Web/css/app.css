@@ -1,0 +1,481 @@
+/* ========================================
+   THE GRAND DERBY
+   Race for the Golden Cup
+   ======================================== */
+
+:root {
+    --emerald: #064E3B;
+    --dark-green: #032D23;
+    --gold: #D4AF70;
+    --ivory: #FFF9EF;
+    --white: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: var(--dark-green);
+    color: var(--ivory);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+
+.main-header {
+    text-align: center;
+    padding: 40px 20px;
+    background: var(--emerald);
+    border-bottom: 2px solid var(--gold);
+}
+
+.main-header h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    color: var(--gold);
+    letter-spacing: 3px;
+}
+
+.main-header p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+    letter-spacing: 2px;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+.welcome-screen {
+    width: 100%;
+    max-width: 900px;
+    padding: 60px 30px;
+    text-align: center;
+    background: var(--emerald);
+    border: 2px solid var(--gold);
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+}
+.welcome-screen h2 {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    color: var(--gold);
+    margin-bottom: 25px;
+}
+
+.welcome-screen p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+/* Start Button */
+
+#start-button {
+    background: var(--gold);
+    color: var(--dark-green);
+    border: 2px solid var(--gold);
+    padding: 16px 35px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+}
+
+#start-button:hover {
+    background: var(--ivory);
+    transform: translateY(-3px);
+}
+
+#start-button:focus-visible {
+    outline: 3px solid var(--white);
+    outline-offset: 5px;
+}
+
+/* Footer */
+
+.main-footer {
+    text-align: center;
+    padding: 20px;
+    background: var(--emerald);
+    border-top: 2px solid var(--gold);
+    color: var(--gold);
+    font-size: 0.9rem;
+}
+.preparation-screen {
+    width: 100%;
+    max-width: 1000px;
+    padding: 40px 30px;
+    background: var(--emerald);
+    border: 2px solid var(--gold);
+    border-radius: 16px;
+    text-align: center;
+}
+.preparation-screen h2 {
+    color: var(--gold);
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+/* Horse Selection */
+.horse-selection {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.horse-card {
+    background: var(--dark-green);
+    border: 1px solid var(--gold);
+    border-radius: 12px;
+    padding: 30px 20px;
+}
+
+.horse-card h3 {
+    color: var(--gold);
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.horse-card p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.horse-card label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.horse-card select {
+    width: 100%;
+    padding: 12px;
+    background: var(--ivory);
+    color: var(--dark-green);
+    border: 1px solid var(--gold);
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+/* Begin Race Button */
+
+#race-button {
+    background: var(--gold);
+    color: var(--dark-green);
+    border: 2px solid var(--gold);
+    border-radius: 8px;
+    padding: 16px 35px;
+    font-family: inherit;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+}
+
+#race-button:hover {
+    background: var(--ivory);
+    transform: translateY(-3px);
+}
+
+#race-button:focus-visible {
+    outline: 3px solid var(--white);
+    outline-offset: 5px;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 600px) {
+    .horse-selection {
+        grid-template-columns: 1fr;
+    }
+
+    .preparation-screen {
+        padding: 25px 15px;
+    }
+}
+/* Custom Selection Menu */
+
+.horse-card select {
+    appearance: none;
+    -webkit-appearance: none;
+    min-height: 45px;
+    padding: 12px 16px;
+    cursor: pointer;
+    background-image: linear-gradient(
+        45deg, transparent 50%, #064E3B 50%
+    ), linear-gradient(
+        135deg, #064E3B 50%, transparent 50%
+    );
+    background-position:
+        calc(100% - 20px) center,
+        calc(100% - 15px) center;
+    background-size: 5px 5px;
+    background-repeat: no-repeat;
+}
+/* Grand Derby Welcome Banner */
+
+.derby-banner {
+    display: block;
+    width: 100%;
+   max-width: 480px;
+    height: auto;
+    border-radius: 12px;
+    margin: 0 auto 25px;
+}
+/* Racehorse Images */
+
+.racehorse-image {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    margin: 15px auto;
+}
+/* Grand Derby Official Logo */
+
+.derby-logo {
+    display: block;
+    width: 240px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 15px;
+}
+/* Grand Derby Racing Arena */
+
+.race-screen {
+    width: 100%;
+    max-width: 1100px;
+    min-width: 0;
+    padding: 25px;
+    text-align: center;
+}
+
+.race-screen h2 {
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.race-announcement {
+    margin-bottom: 20px;
+}
+.racetrack {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1672 / 941;
+    background: url("../images/derby-racetrack-rear.png")
+        center / 100% 100% no-repeat;
+    border: 2px solid var(--gold);
+    border-radius: 12px;
+    overflow: hidden;
+}
+.race-lane {
+    display: contents;
+}
+.racing-horse {
+    position: absolute;
+    bottom: 3%;
+    width: 18%;
+    height: auto;
+    transform: translateX(-50%);
+    transition: left 0.1s linear,
+                bottom 0.1s linear,
+                width 0.1s linear;
+}
+
+#player-horse {
+    left: 40%;
+}
+
+#opponent-horse {
+    left: 65%;
+}
+
+.finish-line {
+    display: none;
+}
+
+.race-commentary {
+    margin: 20px 0;
+    padding: 15px;
+    background: var(--emerald);
+    border: 1px solid var(--gold);
+    border-radius: 8px;
+}
+
+#start-race-button {
+    background: var(--gold);
+    color: var(--dark-green);
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+/* Grand Derby Victory Confetti */
+
+.confetti {
+    position: absolute;
+    top: -20px;
+    width: 9px;
+    height: 14px;
+    z-index: 100;
+    pointer-events: none;
+    animation: confettiFall 4s linear forwards;
+}
+@keyframes confettiFall {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    80% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(650px) rotate(720deg);
+        opacity: 0;
+    }
+}
+/* Grand Derby Championship Ceremony */
+
+.championship-screen {
+    width: 100%;
+    max-width: 900px;
+    padding: 40px 25px;
+    text-align: center;
+}
+
+.championship-screen h2 {
+    color: var(--gold);
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+#champion-title {
+    color: var(--gold);
+    font-size: 1.6rem;
+    margin-bottom: 25px;
+}
+
+.champion-portrait {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    margin: 0 auto 25px;
+    border: 3px solid var(--gold);
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(212, 175, 112, 0.4);
+}
+
+#champion-message {
+    color: var(--ivory);
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+#race-again-button {
+    background: var(--gold);
+    color: var(--dark-green);
+    padding: 15px 35px;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#race-again-button:hover {
+    background: var(--ivory);
+    transform: scale(1.05);
+}
+/* Grand Derby Victory Fireworks */
+
+.firework-spark {
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    z-index: 99;
+    pointer-events: none;
+    box-shadow: 0 0 10px currentColor,
+                0 0 20px currentColor;
+    animation: fireworkBurst 1.8s ease-out forwards;
+}
+
+@keyframes fireworkBurst {
+    0% {
+        transform: translate(0, 0) scale(0.5);
+        opacity: 1;
+    }
+
+    40% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translate(var(--x), var(--y)) scale(0.2);
+        opacity: 0;
+    }
+}
+/* Racing Commentary Text Color */
+
+.race-commentary {
+    color: var(--gold);
+}
+/* Welcome screen tagline */
+#welcome-screen p {
+    color: var(--gold);
+}
+/* Additional spacing above the header logo */
+header {
+    padding-top: 60px;
+}
+
+/* Background Music Toggle */
+#music-toggle {
+    background: var(--dark-green);
+    color: var(--gold);
+    border: 2px solid var(--gold);
+    padding: 16px 25px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s;
+}
+
+#music-toggle:hover {
+    background: var(--gold);
+    color: var(--dark-green);
+}
+
+#music-toggle:focus-visible {
+    outline: 3px solid var(--white);
+    outline-offset: 5px;
+}
+/* Racing Arena Tagline */
+.race-announcement {
+    color: var(--gold);
+}
+/* Championship Congratulations Message */
+#champion-message {
+    color: var(--gold);
+}

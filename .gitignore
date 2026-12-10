@@ -1,0 +1,23 @@
+# macOS system files
+.DS_Store
+._*
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Editor settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+
+# Java build directories
+bin/
+out/
+target/
+
+# Backup files
+*.bak

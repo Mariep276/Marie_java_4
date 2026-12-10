@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Grand Derby | Race for the Golden Cup</title>
+
+    <link rel="stylesheet" href="css/app.css">
+    <script src="js/classes/Racehorse.js" defer></script>
+    <script src="js/classes/RacingStrategy.js" defer></script>
+    <script src="js/classes/RacingEquipment.js" defer></script>
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+    <header class="main-header">
+        <img src="images/derby-logo.png" alt="The Grand Derby official logo" class="derby-logo">
+    </header>
+
+    <main>
+
+        <section class="welcome-screen" id="welcome-screen">
+            <img src="images/derby-banner.png" alt="MP and Alex competing in The Grand Derby" class="derby-banner">
+
+            <h2>Welcome to The Grand Derby</h2>
+
+            <p>
+                Two magnificent racehorses.
+                One prestigious race.
+                One legendary Golden Cup.
+            </p>
+
+            <button id="start-button" type="button">
+                Enter the Derby
+            </button>
+
+            <button id="music-toggle" type="button">
+                Music: Off
+            </button>
+        </section>
+        <section class="preparation-screen" id="preparation-screen" hidden>
+
+            <h2>Prepare for the Grand Derby</h2>
+
+            <div class="horse-selection">
+
+                <div class="horse-card">
+                    <h3>Your Racehorse</h3>
+
+                    <img src="images/mp-racehorse.png" alt="MP riding her black racehorse" class="racehorse-image">
+                    <p>Black Horse</p>
+
+                    <label for="horse-breed">Select your breed:</label>
+
+                    <select id="horse-breed">
+                        <option value="thoroughbred">Thoroughbred</option>
+                        <option value="arabian">Arabian</option>
+                        <option value="quarterhorse">Quarter Horse</option>
+                    </select>
+                </div>
+
+                <div class="horse-card">
+                    <h3>Your Opponent</h3>
+
+                    <img src="images/alex-racehorse.png" alt="Alex riding his white racehorse" class="racehorse-image">
+                    <p>White Horse</p>
+                    <p>Randomly selected opponent</p>
+                </div>
+
+            </div>
+
+            <div class="horse-selection">
+
+                <div class="horse-card">
+                    <h3>Racing Strategy</h3>
+
+                    <label for="racing-strategy">Choose your strategy:</label>
+
+                    <select id="racing-strategy">
+                        <option value="balanced">Balanced Strategy</option>
+                        <option value="speed">Speed Strategy</option>
+                        <option value="power">Power Strategy</option>
+                    </select>
+                </div>
+
+                <div class="horse-card">
+                    <h3>Racing Equipment</h3>
+
+                    <label for="racing-equipment">Choose your equipment:</label>
+
+                    <select id="racing-equipment">
+                        <option value="light">Light Equipment</option>
+                        <option value="standard">Standard Equipment</option>
+                        <option value="premium">Premium Equipment</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <button id="race-button" type="button">
+                Begin the Race
+            </button>
+
+        </section>
+        <section class="race-screen" id="race-screen" hidden>
+
+            <h2>The Grand Derby Racing Arena</h2>
+
+            <p class="race-announcement">
+                Two champions. One Golden Cup.
+            </p>
+
+            <div class="racetrack">
+
+                <div class="finish-line"></div>
+
+                <div class="race-lane player-lane">
+                    <img src="images/mp-racehorse-rear.png" alt="MP racing her black horse" id="player-horse"
+                        class="racing-horse">
+                </div>
+
+                <div class="race-lane opponent-lane">
+                    <img src="images/alex-racehorse-rear.png" alt="Alex racing his white horse" id="opponent-horse"
+                        class="racing-horse">
+                </div>
+
+            </div>
+
+            <div class="race-commentary" id="race-commentary">
+                The horses are ready at the starting line.
+            </div>
+
+            <button id="start-race-button" type="button">
+                Start Racing
+            </button>
+
+        </section>
+
+        <!-- Grand Derby Championship Ceremony -->
+        <section class="championship-screen" id="championship-screen" hidden>
+
+            <h2>The Golden Cup Championship</h2>
+
+            <h3 id="champion-title"></h3>
+
+            <img id="champion-portrait" class="champion-portrait" alt="The Grand Derby Golden Cup Champion">
+
+            <p id="champion-message"></p>
+
+            <button id="race-again-button" type="button">
+                Race Again
+            </button>
+
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 The Grand Derby. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
