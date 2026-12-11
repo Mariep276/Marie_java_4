@@ -131,7 +131,13 @@ The Grand Derby features a luxurious emerald green, champagne gold, and ivory co
 Custom racehorse graphics, a prestigious racing arena, an official Derby logo, and personalized championship portraits create a distinctive and cohesive gaming experience.
 
 ## Acknowledgments
+### Audio Credits
 
+All audio assets were sourced from Pixabay.
+
+- Royal Baroque — The_Mountain
+- Horses Galloping Sound Effect — PWLPL
+- Large Crowd Applause — freesound_community
 Special thanks to Mr. Lewis for his instruction, guidance, and encouragement throughout the Java course.
 
 ChatGPT assisted with brainstorming, visual asset creation, coding guidance, implementation, debugging, and documentation.
