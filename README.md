@@ -133,12 +133,12 @@ Custom racehorse graphics, a prestigious racing arena, an official Derby logo, a
 ## Acknowledgments
 ### Audio Credits
 
-All audio assets were sourced from Pixabay.
+All audio assets were sourced from Freesound.
 
-- Royal Baroque — The_Mountain
-- Horses Galloping Sound Effect — PWLPL
-- Large Crowd Applause — freesound_community
-Special thanks to Mr. Lewis for his instruction, guidance, and encouragement throughout the Java course.
+- Royal Morning — alayan
+- Horse galloping and neighing — sheilaruiz6666
+- MLB Crowd Cheer — tylermyers1992
+Special thanks to Mr. Michael Lewis for his instruction, guidance, and encouragement throughout the Java course.
 
 ChatGPT assisted with brainstorming, visual asset creation, coding guidance, implementation, debugging, and documentation.
 

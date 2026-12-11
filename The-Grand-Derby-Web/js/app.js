@@ -164,7 +164,7 @@ function celebrateVictory() {
 }
 // Grand Derby Background Music
 
-const backgroundMusic = new Audio("audio/derby-background.mp3");
+const backgroundMusic = new Audio("audio/derby-background.wav");
 
 backgroundMusic.loop = true;
 backgroundMusic.volume = 0.3;
@@ -186,7 +186,7 @@ musicToggle.addEventListener("click", async function () {
 });
 // Grand Derby Crowd Celebration
 
-const crowdCheering = new Audio("audio/crowd-cheering.mp3");
+const crowdCheering = new Audio("audio/crowd-cheering.wav");
 
 crowdCheering.volume = 0.8;
 crowdCheering.loop = false;
